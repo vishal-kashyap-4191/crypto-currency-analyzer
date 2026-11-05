@@ -25,7 +25,7 @@ prices["timestamp"] = pd.to_datetime(prices["timestamp"], unit="ms")
 volumes["timestamp"] = pd.to_datetime(volumes["timestamp"], unit="ms")
 
 df = prices.merge(volumes, on="timestamp").set_index("timestamp")
-# print(df.to_string())
+print(df.to_string())
 
 # moving averages
 df["sma_7"] = df["price"].rolling(window=7).mean()
@@ -36,8 +36,8 @@ df["daily_returns"] = df["price"].pct_change() * 100
 # volatility
 volatility = np.std(df["daily_returns"].dropna())
 
-# print(df.round(2).to_string())
-# print(f"volatility : {volatility:.2f}%")
+print(df.round(2).to_string())
+print(f"volatility : {volatility:.2f}%")
 
 # ploting charts
 fig, (ax1, ax2) = plt.subplots(

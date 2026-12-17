@@ -4,9 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Vishal Kashyap", email = "devil0077mkc@gmail.com" }
+    { name = "Vishal Kashyap", email = "vkvishalkashyap7@gmail.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",

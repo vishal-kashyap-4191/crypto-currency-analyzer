@@ -30,7 +30,7 @@
 ## 🌐 Live Demo
 
 A sample chart (Bitcoin, 30 days) is published as a static website on Amazon S3:
-http://vishal-site-2026-xyz.s3-website-ap-southeast-2.amazonaws.com
+https://d1zqrle9w5z11b.cloudfront.net
 (HTTP only for now; HTTPS via CloudFront is planned.)
 
 ## 🚀 Getting Started
